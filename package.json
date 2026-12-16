@@ -1,0 +1,24 @@
+{
+  "name": "cotuong3d",
+  "version": "1.0.0",
+  "description": "Game Cờ Tướng 3D trực tuyến — đồ án môn Quản lý dự án CNTT, lớp 23DTHA7",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/xiangqi.test.js tests/integration.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.16",
+    "socket.io": "^4.8.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
